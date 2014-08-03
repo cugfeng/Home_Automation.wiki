@@ -3,4 +3,4 @@
 3. IR Receiver (HS0038B)
 4. IR Transmitter (TSAL6200)
 
-![IR Schematic](temperature/images/IR_Schematic.png)
+![IR Schematic](https://github.com/cugfeng/Home_Automation/blob/master/temperature/images/IR_Schematic.png)
