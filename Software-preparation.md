@@ -14,7 +14,7 @@ Add below lines into **/etc/modules** to load kernel module during system start 
 
     # For temperature sensor
     wire
-    w1-gpio
+    w1-gpio gpiopin=4
     w1-therm
     
     # For IR
