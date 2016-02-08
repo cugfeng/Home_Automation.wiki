@@ -10,16 +10,13 @@ Install lirc:
 
     sudo apt-get install lirc
 
-Add below lines into **/etc/modules** to load kernel module during system start up:
+Add below lines into **/boot/config.txt** to load kernel module during system start up:
 
     # For temperature sensor
-    wire
-    w1-gpio gpiopin=4
-    w1-therm
+    dtoverlay=w1-gpio,gpiopin=4
     
     # For IR
-    lirc_dev
-    lirc_rpi gpio_in_pin=18 gpio_out_pin=23
+    dtoverlay=lirc-rpi,gpio_out_pin=23,gpio_in_pin=18
 
 Change **/etc/lirc/hardware.conf** as below:
 
